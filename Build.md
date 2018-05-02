@@ -1,0 +1,6 @@
+* [Ubuntu](https://bitbucket.org/glosfer/cpu-miner/wiki/Ubuntu-Build)
+* [Fedora](https://bitbucket.org/glosfer/cpu-miner/wiki/Fedora-Build)
+* [CentOS](https://bitbucket.org/glosfer/cpu-miner/wiki/CentOS-Build)
+* [Windows](https://bitbucket.org/glosfer/cpu-miner/wiki/Windows-Build)
+* [OS X](https://bitbucket.org/glosfer/cpu-miner/wiki/OS-X-Build)
+* [FreeBSD](https://bitbucket.org/glosfer/cpu-miner/wiki/FreeBSD-Build)

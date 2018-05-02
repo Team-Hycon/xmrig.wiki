@@ -1,7 +1,7 @@
 ## Ubuntu 16.04 Xenial Xerus
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev
-git clone https://bitbucket.org/glosfer/cpu-miner.git
+git clone https://github.com/Team-Hycon/xmrig.git
 cd cpu-miner
 mkdir build
 cd build

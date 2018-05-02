@@ -2,7 +2,7 @@
 You need **Xcode** and **Homebrew** installed.
 ```
 brew install cmake libuv libmicrohttpd
-git clone https://bitbucket.org/glosfer/cpu-miner.git
+git clone https://github.com/Team-Hycon/xmrig.git
 cd cpu-miner
 mkdir build
 cd build

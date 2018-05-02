@@ -1,7 +1,7 @@
 ## Fedora 25 or 26
 ```bash
 sudo dnf install -y git cmake gcc gcc-c++ libuv-static libstdc++-static libmicrohttpd-devel
-git clone https://bitbucket.org/glosfer/cpu-miner.git
+git clone https://github.com/Team-Hycon/xmrig.git
 cd cpu-miner
 mkdir build
 cd build

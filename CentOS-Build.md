@@ -5,7 +5,7 @@ Thanks [Maxim-Mazurok](https://github.com/xmrig/xmrig/issues/326) for these inst
 ```bash
 sudo yum install -y epel-release
 sudo yum install -y git make cmake gcc gcc-c++ libstdc++-static libmicrohttpd-devel libuv-static
-git clone https://bitbucket.org/glosfer/cpu-miner.git
+git clone https://github.com/Team-Hycon/xmrig.git
 cd cpu-miner
 mkdir build
 cd build

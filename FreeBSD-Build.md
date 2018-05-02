@@ -18,7 +18,7 @@ portmaster net-p2p/xmrig
 Using Clang:
 ```bash
 pkg install git clang38 cmake libuv libmicrohttpd
-git clone https://bitbucket.org/glosfer/cpu-miner.git
+git clone https://github.com/Team-Hycon/xmrig.git
 cd cpu-miner
 mkdir build
 cd build
@@ -30,7 +30,7 @@ make
 Using GCC:
 ```bash
 pkg install git gcc7 cmake libuv libmicrohttpd
-git clone https://bitbucket.org/glosfer/cpu-miner.git
+git clone https://github.com/Team-Hycon/xmrig.git
 cd cpu-miner
 mkdir build
 cd build
